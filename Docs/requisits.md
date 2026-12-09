@@ -22,6 +22,9 @@
   * Puc eliminar els meus comentaris
   * NO puc eliminar els comentaris dels altres al meu article
 ## 2. Històries d'usuari 
+| Històries d'usuari |
+| ------------------ |
+| Com a usuari vull poder llegir els comentaris que hi ha als articles |
 ## 3. Criteris d'acceptació 
 ## 4. Prioritats 
 ## 5. Contrast amb l'especificació oficial 
